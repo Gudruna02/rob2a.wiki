@@ -1,1 +1,1 @@
-Welcome to the rob2a wiki!
+Þetta er síða fyrir verkefnin mín í áfanganum Rob2a
